@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PersonalEditor Privacy Policy</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#fff;--fg:#1b1b1f;--muted:#5c5c66;--line:#dcdce2;--soft:#f4f4f7;--link:#0a58ca}
+@media (prefers-color-scheme:dark){:root{--bg:#141417;--fg:#ececf1;--muted:#a3a3ae;--line:#34343b;--soft:#1e1e23;--link:#7db3ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang TC","Noto Sans TC",sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:46rem;margin:0 auto;padding:1.25rem 16px 4rem}
+h1{font-size:1.6rem;line-height:1.25;margin:1rem 0 .4rem}
+h2{font-size:1.2rem;margin:2rem 0 .5rem}
+h3{font-size:1rem;margin:1.2rem 0 .3rem}
+p,li{overflow-wrap:anywhere}
+ul{padding-left:1.25rem}
+a{color:var(--link)}
+.meta{color:var(--muted);font-size:.95rem;margin:0 0 1rem}
+.note{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;margin:1rem 0}
+.tablewrap{overflow-x:auto;margin:.6rem 0}
+table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:.45rem .55rem;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+hr{border:0;border-top:2px solid var(--line);margin:3rem 0 1rem}
+.jump{font-size:.95rem}
+</style>
+</head>
+<body>
+<main>
+
+<p class="jump"><a href="#en">English</a> · <a href="#zh">繁體中文</a></p>
+
+<section id="en" lang="en">
+<h1>PersonalEditor Privacy Policy</h1>
+<p class="meta">TestFlight beta · Effective 2026-11-28 · Last updated 2026-11-28</p>
+<div class="note">This is a draft policy for the TestFlight beta. It describes what the app and our test server do today. It will change as the beta changes; the “Last updated” date above shows the newest version.</div>
+
+<h2>1. Editing stays on your phone</h2>
+<ul>
+<li>PersonalEditor is a photo and video editor for iPhone. Editing happens on your device.</li>
+<li>Editing needs no account. Your videos are not uploaded.</li>
+<li>The app edits its own copy of your media. Your originals are not changed.</li>
+<li>The app has no ads, no analytics and no third-party SDKs. The only part of the app that goes online is the AI assistant.</li>
+</ul>
+
+<h2>2. The AI assistant (the only part that goes online)</h2>
+<ul>
+<li><strong>Agree first.</strong> Before anything is sent, the app shows a data notice. You must tap “Agree and send” (同意並送出). You can withdraw at any time from the “⋯” menu in the AI chat: “Stop using AI” (停止使用 AI). The next send asks again.</li>
+<li><strong>Then sign in with Apple.</strong> AI features need Sign in with Apple. No other sign-in exists.</li>
+<li><strong>What is sent:</strong> small pictures taken from your timeline (about one a second; a few more when the AI looks closer at a part), a summary of your edit, the text of speech heard in your clips and when it was said, the names and lengths of music files you imported, your messages to the AI and the last few turns of the chat. <strong>Your videos and the sound itself are not sent.</strong> The names and paths of your video files are not sent.</li>
+<li><strong>Where it goes:</strong> to our server, which passes it to Anthropic (the company behind Claude) to make the edit plan. The app does not connect to Anthropic directly. In this TestFlight build, the server is our test server.</li>
+<li><strong>Gemini is not offered</strong> in this build. Nothing is sent to Google.</li>
+<li>For longer projects, the small pictures are first put in a temporary set on our server and in Anthropic’s file service. The set ends after 55 minutes and is then deleted. Withdrawing consent also deletes it.</li>
+<li>A request that has already been sent cannot be taken back.</li>
+<li>You can check this yourself: Settings &gt; Privacy &amp; Security &gt; App Privacy Report. Without the AI assistant the app shows no network activity.</li>
+</ul>
+
+<h2>3. Data we collect</h2>
+<p>These are the data types we declare. We do not track you. None of this is used for advertising, and we do not sell it. Every purpose below is “App Functionality”: making the app and its AI assistant work.</p>
+<div class="tablewrap">
+<table>
+<thead><tr><th>Data type</th><th>What it is here</th><th>Linked to your account?</th></tr></thead>
+<tbody>
+<tr><td>Photos or Videos</td><td>The small pictures from your timeline that are sent to the AI assistant (not your videos).</td><td>Yes</td></tr>
+<tr><td>Other User Content</td><td>Your messages to the AI, the edit summary, the text of speech heard in your clips, and the names and lengths of imported music files.</td><td>Yes</td></tr>
+<tr><td>Email Address</td><td>The email Apple gives us when you sign in. It may be Apple’s “Hide My Email” address.</td><td>Yes</td></tr>
+<tr><td>Name</td><td>The name Apple gives us when you sign in (Apple gives it only the first time).</td><td>Yes</td></tr>
+<tr><td>User ID</td><td>The account id Apple gives us. We keep a one-way hash of it, not the id itself.</td><td>Yes</td></tr>
+<tr><td>Product Interaction</td><td>Which feature was used, on which day, and how many times; also the app version, iPhone model, iOS version and language.</td><td>Yes</td></tr>
+<tr><td>Other Diagnostic Data</td><td>Request logs on our test server (see section 5). They hold only fixed fields such as timing, counts and error codes.</td><td>No</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>4. Sign-in data</h2>
+<p>The user id, name and email that Apple gives us (the email may be a hidden one) are used only to know who you are and to count your use. The email and name are stored encrypted. We also keep Apple’s refresh token, encrypted; its only use is to revoke your Apple authorization when you delete your account.</p>
+<p>We do not store your videos, projects, chats or payment details.</p>
+
+<h2>5. Test server logs and how long we keep data</h2>
+<ul>
+<li><strong>Request content</strong> (your messages, the edit summary, pictures, speech text) is passed on to Anthropic to make the plan. Apart from the temporary picture set described in section 2, our server does not store it, and it is never written to any log.</li>
+<li><strong>Test server logs.</strong> To find problems during the beta, the test server writes one line for each request with fixed fields only: for example the path, mode, timing, counts, status and error codes. These lines do not contain your messages, pictures, speech text, file names, tokens or addresses. Our hosting provider (Cloudflare) also receives each request’s IP address and may keep its own request records under its own policy.</li>
+<li><strong>How long test logs are kept:</strong> they are kept while the beta runs, for finding problems. We have not set a fixed period yet; this policy will say so when we do.</li>
+<li><strong>Usage counts:</strong> kept for the day and the 90 days before it, then deleted. Batch ids used to block duplicates are kept 35 days.</li>
+<li><strong>Account record</strong> (email, name, hashed account id, device list): kept until you delete your account. There is no automatic expiry.</li>
+<li><strong>Anthropic</strong> handles the data it receives under its own policies, which we do not control.</li>
+</ul>
+
+<h2>6. Deleting your data</h2>
+<ul>
+<li><strong>Delete your account:</strong> Settings &gt; Account &gt; Delete Account (設定 &gt; 帳號 &gt; 刪除帳號). The app first revokes your Apple authorization. If that fails, nothing is deleted and you can try again. After it succeeds, we delete your account record, your usage counts and batch ids, and the account tokens of your devices on our server.</li>
+<li>Usage counts made before you signed in are tied to the app installation, not to your account. They are not removed by account deletion and are deleted after 90 days. The device’s own token stays registered.</li>
+<li><strong>On your phone:</strong> your projects and AI chats stay on the phone. Deleting a project deletes its chat. “Stop using AI” deletes the chats of all projects. Deleting the app removes everything stored on the phone.</li>
+</ul>
+
+<h2>7. Children</h2>
+<p>PersonalEditor is not meant for children under 13, and we do not knowingly collect data from them.</p>
+
+<h2>8. Contact</h2>
+<p>In the TestFlight app, use “Send Beta Feedback”. Or open an issue at <a href="https://github.com/KH95314/personal-editor-privacy/issues">https://github.com/KH95314/personal-editor-privacy/issues</a>.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>We will update this policy as the beta changes. The “Last updated” date at the top shows when it last changed.</p>
+</section>
+
+<hr>
+
+<section id="zh" lang="zh-Hant">
+<h1>PersonalEditor 隱私權政策</h1>
+<p class="meta">TestFlight 測試版 · 生效日期 2026-11-28 · 最後更新 2026-11-28</p>
+<div class="note">這是 TestFlight 測試版的政策草稿，寫的是 App 和我們的測試伺服器現在做的事。它會隨著測試改變；最新的版本看上面的「最後更新」日期。</div>
+
+<h2>1. 剪輯留在你的手機上</h2>
+<ul>
+<li>PersonalEditor 是 iPhone 上的照片與影片編輯器。編輯在你的手機上進行。</li>
+<li>剪輯不用帳號。你的影片不會上傳。</li>
+<li>App 編輯的是自己的副本，不會改你的原始素材。</li>
+<li>App 沒有廣告、沒有分析工具、沒有第三方 SDK。App 裡唯一會連網的是 AI 助手。</li>
+</ul>
+
+<h2>2. AI 助手（唯一會連網的部分）</h2>
+<ul>
+<li><strong>先同意。</strong>送出任何東西之前，App 會先顯示資料說明，你要點「同意並送出」。你隨時可以收回：在 AI 聊天畫面的「⋯」選單選「停止使用 AI」。下次送出會再問一次。</li>
+<li><strong>再用 Apple 登入。</strong>用 AI 功能要先用 Sign in with Apple 登入。沒有其他登入方式。</li>
+<li><strong>送出什麼：</strong>從時間軸取的小圖（大約每秒一張；AI 要細看某一段時會多送幾張）、剪輯摘要、你的片段裡說話轉成的文字和說話的時間、你匯入的音樂檔的檔名和長度、你對 AI 說的話，以及聊天裡前面幾句。<strong>不會送你的影片，也不會送聲音本身。</strong>你的影片檔名和路徑也不會送。</li>
+<li><strong>送到哪：</strong>送到我們的伺服器，再由伺服器轉給 Anthropic（Claude 的公司）產生剪輯計畫。App 不會直接連 Anthropic。這個 TestFlight 版連的是我們的測試伺服器。</li>
+<li>這一版<strong>沒有開 Gemini</strong>，不會送任何東西給 Google。</li>
+<li>較長的專案，小圖會先放進我們伺服器和 Anthropic 檔案服務裡的一個暫時集合。集合 55 分鐘後結束並刪除。收回同意時也會刪掉。</li>
+<li>已經送出去的請求收不回來。</li>
+<li>你可以自己查：設定 &gt; 隱私權與安全性 &gt; App 隱私權報告。不用 AI 助手時，App 不會有網路活動。</li>
+</ul>
+
+<h2>3. 我們收集的資料</h2>
+<p>下面是我們申報的資料種類。我們不追蹤你。這些資料不用於廣告，我們也不賣。每一項的用途都只有「App 功能」：讓 App 和 AI 助手能運作。</p>
+<div class="tablewrap">
+<table>
+<thead><tr><th>資料種類</th><th>在這裡指什麼</th><th>跟你的帳號連結？</th></tr></thead>
+<tbody>
+<tr><td>照片或影片（Photos or Videos）</td><td>送給 AI 助手的時間軸小圖（不是你的影片）。</td><td>是</td></tr>
+<tr><td>其他使用者內容（Other User Content）</td><td>你對 AI 說的話、剪輯摘要、片段裡說話轉成的文字，以及匯入的音樂檔的檔名和長度。</td><td>是</td></tr>
+<tr><td>電子郵件地址（Email Address）</td><td>你登入時 Apple 給我們的 email，可能是 Apple 的「隱藏我的電子郵件」地址。</td><td>是</td></tr>
+<tr><td>名字（Name）</td><td>你登入時 Apple 給我們的名字（Apple 只在第一次給）。</td><td>是</td></tr>
+<tr><td>使用者 ID（User ID）</td><td>Apple 給我們的帳號編號。我們存的是它的單向雜湊，不是編號本身。</td><td>是</td></tr>
+<tr><td>產品互動（Product Interaction）</td><td>用了哪個功能、哪一天、幾次；另外有 App 版本、iPhone 型號、iOS 版本和語言。</td><td>是</td></tr>
+<tr><td>其他診斷資料（Other Diagnostic Data）</td><td>我們測試伺服器上的請求紀錄（見第 5 節）。只有固定欄位，例如耗時、次數和錯誤代碼。</td><td>否</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>4. 登入資料</h2>
+<p>Apple 給我們的使用者 ID、名字和 email（email 可能是隱藏的）只用來認人和算用量。email 和名字加密存放。我們也存 Apple 的 refresh token（加密），它唯一的用途是在你刪除帳號時向 Apple 撤銷授權。</p>
+<p>我們不存你的影片、專案、聊天內容和付款資料。</p>
+
+<h2>5. 測試伺服器的紀錄與保存期間</h2>
+<ul>
+<li><strong>請求內容</strong>（你說的話、剪輯摘要、小圖、說話文字）只轉給 Anthropic 產生計畫。除了第 2 節說的暫時小圖集合以外，我們的伺服器不存，也不會寫進任何紀錄。</li>
+<li><strong>測試伺服器的紀錄。</strong>為了在測試期間查問題，測試伺服器每個請求寫一行，只有固定欄位：例如路徑、模式、耗時、次數、狀態和錯誤代碼。這些紀錄不含你說的話、小圖、說話文字、檔名、token 或地址。我們的託管平台（Cloudflare）也會收到每個請求的 IP 位址，並可能依它自己的政策留請求紀錄。</li>
+<li><strong>測試紀錄保存多久：</strong>測試期間保存，用來查問題。目前還沒有定固定的保存天數；定了會寫在這份政策裡。</li>
+<li><strong>使用次數：</strong>存當天加前 90 天，更早的刪除。用來擋重複送的批次編號存 35 天。</li>
+<li><strong>帳號記錄</strong>（email、名字、帳號編號的雜湊、裝置清單）：存到你自己刪除帳號為止，沒有自動到期。</li>
+<li><strong>Anthropic</strong> 依它自己的政策處理收到的資料，我們無法控制。</li>
+</ul>
+
+<h2>6. 怎麼刪除你的資料</h2>
+<ul>
+<li><strong>刪除帳號：</strong>設定 &gt; 帳號 &gt; 刪除帳號。App 會先向 Apple 撤銷授權。撤銷失敗時，什麼都不會刪，你可以再試。撤銷成功後，我們會刪掉伺服器上的帳號記錄、你的使用次數和批次編號，以及你各台裝置的帳號 token。</li>
+<li>登入之前的使用次數是記在 App 的安裝上，不屬於你的帳號。刪除帳號不會刪它，它在 90 天後自動刪除。裝置本身的 token 仍是註冊狀態。</li>
+<li><strong>手機上的資料：</strong>專案和 AI 聊天留在手機上。刪除專案會一起刪掉它的聊天。「停止使用 AI」會刪掉所有專案的聊天。刪掉 App 就會移除手機上存的一切。</li>
+</ul>
+
+<h2>7. 兒童</h2>
+<p>PersonalEditor 不是給 13 歲以下的兒童使用的，我們也不會故意收集他們的資料。</p>
+
+<h2>8. 聯絡方式</h2>
+<p>在 TestFlight App 裡用「Send Beta Feedback」。或到這裡開一個 issue：<a href="https://github.com/KH95314/personal-editor-privacy/issues">https://github.com/KH95314/personal-editor-privacy/issues</a>。</p>
+
+<h2>9. 政策的更新</h2>
+<p>政策會隨測試更新。最後更新的日期寫在頁首。</p>
+</section>
+
+</main>
+</body>
+</html>
