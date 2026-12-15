@@ -1,3 +1,3 @@
-# PersonalEditor Privacy Policy
+# GenieCut Privacy Policy
 
-Privacy policy page for the PersonalEditor TestFlight beta.
+Privacy policy page for the GenieCut TestFlight beta.
