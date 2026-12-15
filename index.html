@@ -34,65 +34,75 @@ hr{border:0;border-top:2px solid var(--line);margin:3rem 0 1rem}
 
 <section id="en" lang="en">
 <h1>PersonalEditor Privacy Policy</h1>
-<p class="meta">TestFlight beta · Effective 2026-11-28 · Last updated 2026-11-28</p>
+<p class="meta">TestFlight beta · Effective 2026-12-14 · Last updated 2026-12-14</p>
 <div class="note">This is a draft policy for the TestFlight beta. It describes what the app and our test server do today. It will change as the beta changes; the “Last updated” date above shows the newest version.</div>
 
 <h2>1. Editing stays on your phone</h2>
 <ul>
-<li>PersonalEditor is a photo and video editor for iPhone. Editing happens on your device.</li>
-<li>Editing needs no account. Your videos are not uploaded.</li>
+<li>PersonalEditor is a video editor for iPhone. Editing happens on your device.</li>
+<li>Editing needs no account. Editing by hand does not upload your videos.</li>
 <li>The app edits its own copy of your media. Your originals are not changed.</li>
-<li>The app has no ads, no analytics and no third-party SDKs. The only part of the app that goes online is the AI assistant.</li>
+<li>The app has no ads and no third-party SDKs. It goes online only for the AI features, for Sign in with Apple, and, if you turn it on, for beta diagnostics (section 2).</li>
 </ul>
 
-<h2>2. The AI assistant (the only part that goes online)</h2>
+<h2>2. The AI features (the part that goes online)</h2>
 <ul>
-<li><strong>Agree first.</strong> Before anything is sent, the app shows a data notice. You must tap “Agree and send” (同意並送出). You can withdraw at any time from the “⋯” menu in the AI chat: “Stop using AI” (停止使用 AI). The next send asks again.</li>
-<li><strong>Then sign in with Apple.</strong> AI features need Sign in with Apple. No other sign-in exists.</li>
-<li><strong>What is sent:</strong> small pictures taken from your timeline (about one a second; a few more when the AI looks closer at a part), a summary of your edit, the text of speech heard in your clips and when it was said, the names and lengths of music files you imported, your messages to the AI and the last few turns of the chat. <strong>Your videos and the sound itself are not sent.</strong> The names and paths of your video files are not sent.</li>
-<li><strong>Where it goes:</strong> to our server, which passes it to Anthropic (the company behind Claude) to make the edit plan. The app does not connect to Anthropic directly. In this TestFlight build, the server is our test server.</li>
-<li><strong>Gemini is not offered</strong> in this build. Nothing is sent to Google.</li>
-<li>For longer projects, the small pictures are first put in a temporary set on our server and in Anthropic’s file service. The set ends after 55 minutes and is then deleted. Withdrawing consent also deletes it.</li>
+<li><strong>What they are.</strong> “Instant Cut” (一鍵剪片) makes a first cut of the videos you pick. “New Cut Style” (新增剪法) learns a cut style from videos you like. Both use Google Gemini.</li>
+<li><strong>Agree first.</strong> Before anything is sent, the app shows a notice that lists what the AI gets. Nothing is sent until you tap “Agree” (同意). If the notice changes, the app asks again.</li>
+<li><strong>Then sign in with Apple.</strong> AI features need Sign in with Apple. No other sign-in exists. The account ID, email and name that Apple gives go to our account service, not to Google.</li>
+<li><strong>What is sent for Instant Cut:</strong> a smaller copy of the videos being cut, with their sound and the people in them (up to 10 clips); one small picture per second of the project’s other videos; small pictures of highlights you mark, and your reason if you wrote one; the spoken words as text, with their times (speech is turned into text on your phone); a summary of the edit; the names and lengths of audio files you imported from Files; the names of styles you saved; and what you type to the AI, including the cut style you picked. The notice also lists earlier AI chat in the project; the AI chat is hidden in this build.</li>
+<li><strong>What is sent for New Cut Style:</strong> up to 5 videos you pick, at a reduced size, with their sound and the people in them (up to the first 3 minutes of each), and small pictures cut from them that show their on-screen text.</li>
+<li><strong>Your original files are never uploaded.</strong></li>
+<li><strong>Where it goes:</strong> the smaller video copies are usually uploaded from your iPhone straight to Google’s file service, and sometimes through our server. Everything else goes through our server to Google. In this TestFlight build, our server is our test server.</li>
+<li><strong>Only Google Gemini.</strong> The AI in this build is Google Gemini. No feature in this build sends your data to any other AI company. Signing in from Settings &gt; Account shows the same notice first.</li>
+<li><strong>Daily limit.</strong> AI use has a daily limit. When it is used up, the app asks you to try again tomorrow.</li>
+<li><strong>Stop using AI.</strong> Settings &gt; Account has “Stop using AI” (設定 &gt; 帳號 &gt; 停止使用 AI), whether you are signed in or not. It acts at once: it withdraws your consent and stops AI work, and the next send asks again. You can also sign out or delete your account in Settings &gt; Account; AI features send nothing while you are signed out. Section 6 says what is deleted.</li>
 <li>A request that has already been sent cannot be taken back.</li>
-<li>You can check this yourself: Settings &gt; Privacy &amp; Security &gt; App Privacy Report. Without the AI assistant the app shows no network activity.</li>
+<li><strong>Beta diagnostics (optional, off by default).</strong> Settings &gt; Beta diagnostics &gt; “Share editing diagnostics” (設定 &gt; 測試版診斷 &gt; 傳送剪片診斷). When on, the app sends Instant Cut’s steps, status, timings, data sizes, build number and random tracking IDs to our test server’s logs. It never sends your media or transcripts. Reports waiting on the phone are kept one day at most and are cleared when you turn it off.</li>
+<li>You can check the app’s network activity yourself: Settings &gt; Privacy &amp; Security &gt; App Privacy Report.</li>
 </ul>
 
 <h2>3. Data we collect</h2>
-<p>These are the data types we declare. We do not track you. None of this is used for advertising, and we do not sell it. Every purpose below is “App Functionality”: making the app and its AI assistant work.</p>
+<p>These are the data types this TestFlight build declares. We do not track you. None of this is used for advertising, and we do not sell it. Every purpose below is “App Functionality”: making the app and its AI features work. Product Interaction is also declared as “Analytics”: our own usage counts, used to improve the app.</p>
 <div class="tablewrap">
 <table>
 <thead><tr><th>Data type</th><th>What it is here</th><th>Linked to your account?</th></tr></thead>
 <tbody>
-<tr><td>Photos or Videos</td><td>The small pictures from your timeline that are sent to the AI assistant (not your videos).</td><td>Yes</td></tr>
-<tr><td>Other User Content</td><td>Your messages to the AI, the edit summary, the text of speech heard in your clips, and the names and lengths of imported music files.</td><td>Yes</td></tr>
+<tr><td>Photos or Videos</td><td>The smaller copies of your videos and the small pictures that are sent to the AI (not your original files).</td><td>Yes</td></tr>
+<tr><td>Audio Data</td><td>The sound inside those smaller video copies.</td><td>Yes</td></tr>
+<tr><td>Other User Content</td><td>What you type to the AI, the cut style, the edit summary, the text of speech heard in your videos, your reasons for highlights, the names and lengths of imported audio files, and the names of styles you saved.</td><td>Yes</td></tr>
 <tr><td>Email Address</td><td>The email Apple gives us when you sign in. It may be Apple’s “Hide My Email” address.</td><td>Yes</td></tr>
 <tr><td>Name</td><td>The name Apple gives us when you sign in (Apple gives it only the first time).</td><td>Yes</td></tr>
 <tr><td>User ID</td><td>The account id Apple gives us. We keep a one-way hash of it, not the id itself.</td><td>Yes</td></tr>
-<tr><td>Product Interaction</td><td>Which feature was used, on which day, and how many times; also the app version, iPhone model, iOS version and language.</td><td>Yes</td></tr>
-<tr><td>Other Diagnostic Data</td><td>Request logs on our test server (see section 5). They hold only fixed fields such as timing, counts and error codes.</td><td>No</td></tr>
+<tr><td>Product Interaction</td><td>Which AI feature your account used, on which day, and how many times.</td><td>Yes</td></tr>
+<tr><td>Other Diagnostic Data</td><td>Request logs on our test server, and the optional beta diagnostics (sections 2 and 5). They hold only fixed fields such as timing, counts and error codes.</td><td>No</td></tr>
 </tbody>
 </table>
 </div>
 
 <h2>4. Sign-in data</h2>
-<p>The user id, name and email that Apple gives us (the email may be a hidden one) are used only to know who you are and to count your use. The email and name are stored encrypted. We also keep Apple’s refresh token, encrypted; its only use is to revoke your Apple authorization when you delete your account.</p>
-<p>We do not store your videos, projects, chats or payment details.</p>
+<p>The user id, name and email that Apple gives us (the email may be a hidden one) are used only to know who you are and to count your use. They are not sent to Google. The email and name are stored encrypted. We also keep Apple’s refresh token, encrypted; its only use is to revoke your Apple authorization when you delete your account.</p>
+<p>To use AI features, your iPhone also registers with our server through Apple’s App Attest. For this we keep a key id, a public key and a one-way hash of the device’s token.</p>
+<p>We do not store your original videos, your projects or payment details.</p>
 
 <h2>5. Test server logs and how long we keep data</h2>
 <ul>
-<li><strong>Request content</strong> (your messages, the edit summary, pictures, speech text) is passed on to Anthropic to make the plan. Apart from the temporary picture set described in section 2, our server does not store it, and it is never written to any log.</li>
-<li><strong>Test server logs.</strong> To find problems during the beta, the test server writes one line for each request with fixed fields only: for example the path, mode, timing, counts, status and error codes. These lines do not contain your messages, pictures, speech text, file names, tokens or addresses. Our hosting provider (Cloudflare) also receives each request’s IP address and may keep its own request records under its own policy.</li>
+<li><strong>Request content</strong> (what you type, the cut style, the edit summary, pictures, speech text) is passed on to Google to make the cut. Instant Cut and New Cut Style run as background jobs: our server holds the request while the job waits or runs (a job is stopped after 56 minutes at most) and clears it when the job ends. The result is kept up to 24 hours, and is removed sooner once your phone has received it. Request content is never written to any log.</li>
+<li><strong>Uploaded video copies</strong> are stored in Google’s file service, not on our server. Our server keeps only a record of each upload (for example its size, length and Google’s file name). It stops using a copy after 55 minutes and asks Google to delete it about 60 minutes after the upload began. It asks sooner when you choose “Stop using AI”, when you delete your account, or when a New Cut Style job ends. A delete that fails is tried again. Beyond that, Google handles the data it receives under its own policies, which we do not control.</li>
+<li><strong>Test server logs.</strong> To find problems during the beta, the test server writes one line for each request with fixed fields only: for example the path, mode, timing, counts, status and error codes. These lines do not contain what you typed, pictures, speech text, file names, tokens or addresses. Beta diagnostics, when you turn them on, go to the same logs. Our hosting provider (Cloudflare) also receives each request’s IP address and may keep its own request records under its own policy. Our server also uses the IP address to count requests for rate limits.</li>
 <li><strong>How long test logs are kept:</strong> they are kept while the beta runs, for finding problems. We have not set a fixed period yet; this policy will say so when we do.</li>
-<li><strong>Usage counts:</strong> kept for the day and the 90 days before it, then deleted. Batch ids used to block duplicates are kept 35 days.</li>
+<li><strong>Usage counts:</strong> kept for the day and the 90 days before it, then deleted.</li>
 <li><strong>Account record</strong> (email, name, hashed account id, device list): kept until you delete your account. There is no automatic expiry.</li>
-<li><strong>Anthropic</strong> handles the data it receives under its own policies, which we do not control.</li>
+<li><strong>Device registration</strong> (section 4): we have not set a period for deleting it yet.</li>
 </ul>
 
 <h2>6. Deleting your data</h2>
 <ul>
-<li><strong>Delete your account:</strong> Settings &gt; Account &gt; Delete Account (設定 &gt; 帳號 &gt; 刪除帳號). The app first revokes your Apple authorization. If that fails, nothing is deleted and you can try again. After it succeeds, we delete your account record, your usage counts and batch ids, and the account tokens of your devices on our server.</li>
-<li>Usage counts made before you signed in are tied to the app installation, not to your account. They are not removed by account deletion and are deleted after 90 days. The device’s own token stays registered.</li>
-<li><strong>On your phone:</strong> your projects and AI chats stay on the phone. Deleting a project deletes its chat. “Stop using AI” deletes the chats of all projects. Deleting the app removes everything stored on the phone.</li>
+<li><strong>Delete your account:</strong> Settings &gt; Account &gt; Delete Account (設定 &gt; 帳號 &gt; 刪除帳號). Our server first revokes your Apple authorization. If that fails, nothing is deleted and you can try again. After it succeeds, we remove the records of the video copies your devices uploaded and ask Google to delete those copies, then delete your account record, your usage counts, and the account tokens of your devices on our server. The device’s own token stays registered.</li>
+<li>On your phone, deleting the account stops AI requests and removes what the AI left there (video copies made for upload, results not yet opened, AI chats). Your projects and videos are not touched.</li>
+<li><strong>Sign out:</strong> Settings &gt; Account &gt; Sign Out (登出) stops AI requests on this phone. Your account record stays on our server.</li>
+<li><strong>Stop using AI</strong> (section 2): the app cancels AI work and deletes, on the phone, the video copies made for upload, results not yet opened and AI chats. It also asks our server to delete your jobs and uploaded video copies; our server then asks Google to delete them. If the phone is offline, the copies are deleted on the schedule in section 5.</li>
+<li><strong>On your phone:</strong> your projects and saved cut styles stay on the phone. Deleting the app removes everything stored on the phone.</li>
 </ul>
 
 <h2>7. Children</h2>
@@ -109,65 +119,75 @@ hr{border:0;border-top:2px solid var(--line);margin:3rem 0 1rem}
 
 <section id="zh" lang="zh-Hant">
 <h1>PersonalEditor 隱私權政策</h1>
-<p class="meta">TestFlight 測試版 · 生效日期 2026-11-28 · 最後更新 2026-11-28</p>
+<p class="meta">TestFlight 測試版 · 生效日期 2026-12-14 · 最後更新 2026-12-14</p>
 <div class="note">這是 TestFlight 測試版的政策草稿，寫的是 App 和我們的測試伺服器現在做的事。它會隨著測試改變；最新的版本看上面的「最後更新」日期。</div>
 
 <h2>1. 剪輯留在你的手機上</h2>
 <ul>
-<li>PersonalEditor 是 iPhone 上的照片與影片編輯器。編輯在你的手機上進行。</li>
-<li>剪輯不用帳號。你的影片不會上傳。</li>
+<li>PersonalEditor 是 iPhone 上的影片剪輯 App。剪輯在你的手機上進行。</li>
+<li>剪輯不用帳號。自己動手剪，不會上傳你的影片。</li>
 <li>App 編輯的是自己的副本，不會改你的原始素材。</li>
-<li>App 沒有廣告、沒有分析工具、沒有第三方 SDK。App 裡唯一會連網的是 AI 助手。</li>
+<li>App 沒有廣告、沒有第三方 SDK。App 只有三種情況會連網：用 AI 功能、用 Apple 登入，以及你打開測試版診斷的時候（見第 2 節）。</li>
 </ul>
 
-<h2>2. AI 助手（唯一會連網的部分）</h2>
+<h2>2. AI 功能（會連網的部分）</h2>
 <ul>
-<li><strong>先同意。</strong>送出任何東西之前，App 會先顯示資料說明，你要點「同意並送出」。你隨時可以收回：在 AI 聊天畫面的「⋯」選單選「停止使用 AI」。下次送出會再問一次。</li>
-<li><strong>再用 Apple 登入。</strong>用 AI 功能要先用 Sign in with Apple 登入。沒有其他登入方式。</li>
-<li><strong>送出什麼：</strong>從時間軸取的小圖（大約每秒一張；AI 要細看某一段時會多送幾張）、剪輯摘要、你的片段裡說話轉成的文字和說話的時間、你匯入的音樂檔的檔名和長度、你對 AI 說的話，以及聊天裡前面幾句。<strong>不會送你的影片，也不會送聲音本身。</strong>你的影片檔名和路徑也不會送。</li>
-<li><strong>送到哪：</strong>送到我們的伺服器，再由伺服器轉給 Anthropic（Claude 的公司）產生剪輯計畫。App 不會直接連 Anthropic。這個 TestFlight 版連的是我們的測試伺服器。</li>
-<li>這一版<strong>沒有開 Gemini</strong>，不會送任何東西給 Google。</li>
-<li>較長的專案，小圖會先放進我們伺服器和 Anthropic 檔案服務裡的一個暫時集合。集合 55 分鐘後結束並刪除。收回同意時也會刪掉。</li>
+<li><strong>有哪些。</strong>「一鍵剪片」（Instant Cut）幫你把選的影片先剪出一版。「新增剪法」（New Cut Style）從你喜歡的影片學剪法。兩個都用 Google Gemini。</li>
+<li><strong>先同意。</strong>送出任何東西之前，App 會先顯示說明，列出 AI 會收到什麼。你點「同意」之前，什麼都不會送。說明的內容有改時，App 會再問一次。</li>
+<li><strong>再用 Apple 登入。</strong>用 AI 功能要先用 Sign in with Apple 登入。沒有其他登入方式。Apple 給的帳號編號、email 和名字會送到我們的帳號服務，不會交給 Google。</li>
+<li><strong>一鍵剪片送出什麼：</strong>要剪的影片的縮小版，包含聲音和畫面裡的人（最多 10 段）；專案裡其他影片每秒一張小圖；你標的重點那一格的小圖，還有你寫的原因（有寫才送）；說話轉成的文字和時間（語音在你的手機上轉成文字）；剪輯摘要；你從「檔案」匯入的音樂檔的檔名和長度；你存的樣式名稱；以及你打給 AI 的話，包含你選的剪法。說明裡也列了專案前面的 AI 對話；這一版的 AI 對話是隱藏的。</li>
+<li><strong>新增剪法送出什麼：</strong>你選的影片（最多 5 支）的縮小版，包含聲音和畫面裡的人（每支最多前 3 分鐘），以及從影片裁下來、有畫面文字的小圖。</li>
+<li><strong>不會上傳你的原始檔。</strong></li>
+<li><strong>送到哪：</strong>影片的縮小版通常從你的 iPhone 直接上傳到 Google 的檔案服務，有時會經過我們的伺服器。其他資料經過我們的伺服器交給 Google。這個 TestFlight 版連的是我們的測試伺服器。</li>
+<li><strong>只用 Google Gemini。</strong>這一版的 AI 是 Google Gemini。這一版沒有任何功能會把你的資料交給其他 AI 公司。從 設定 &gt; 帳號 登入時，也會先顯示同一份說明。</li>
+<li><strong>每日上限。</strong>AI 每天有使用上限。用完時，App 會請你明天再試。</li>
+<li><strong>停止使用 AI。</strong>設定 &gt; 帳號 裡有「停止使用 AI」（Settings &gt; Account &gt; Stop using AI），有沒有登入都看得到。點了馬上生效：收回同意、停掉 AI 的工作，下次送出會再問一次。你也可以到 設定 &gt; 帳號 登出或刪除帳號；登出後 AI 功能不會送出任何東西。會刪掉什麼見第 6 節。</li>
 <li>已經送出去的請求收不回來。</li>
-<li>你可以自己查：設定 &gt; 隱私權與安全性 &gt; App 隱私權報告。不用 AI 助手時，App 不會有網路活動。</li>
+<li><strong>測試版診斷（可選，預設關閉）。</strong>設定 &gt; 測試版診斷 &gt;「傳送剪片診斷」（Settings &gt; Beta diagnostics &gt; Share editing diagnostics）。打開後，App 會把一鍵剪片的步驟、狀態、耗時、資料大小、版本和隨機追蹤編號傳到我們測試伺服器的紀錄。不會傳你的素材和逐字稿。手機上待傳的記錄最多留一天，關閉就清除。</li>
+<li>App 的網路活動你可以自己查：設定 &gt; 隱私權與安全性 &gt; App 隱私權報告。</li>
 </ul>
 
 <h2>3. 我們收集的資料</h2>
-<p>下面是我們申報的資料種類。我們不追蹤你。這些資料不用於廣告，我們也不賣。每一項的用途都只有「App 功能」：讓 App 和 AI 助手能運作。</p>
+<p>下面是這個 TestFlight 版申報的資料種類。我們不追蹤你。這些資料不用於廣告，我們也不賣。每一項的用途都是「App 功能」：讓 App 和 AI 功能能運作。「產品互動」另外也申報了「分析」：我們自己記的使用次數，用來改進 App。</p>
 <div class="tablewrap">
 <table>
 <thead><tr><th>資料種類</th><th>在這裡指什麼</th><th>跟你的帳號連結？</th></tr></thead>
 <tbody>
-<tr><td>照片或影片（Photos or Videos）</td><td>送給 AI 助手的時間軸小圖（不是你的影片）。</td><td>是</td></tr>
-<tr><td>其他使用者內容（Other User Content）</td><td>你對 AI 說的話、剪輯摘要、片段裡說話轉成的文字，以及匯入的音樂檔的檔名和長度。</td><td>是</td></tr>
+<tr><td>照片或影片（Photos or Videos）</td><td>送給 AI 的影片縮小版和小圖（不是你的原始檔）。</td><td>是</td></tr>
+<tr><td>音訊資料（Audio Data）</td><td>影片縮小版裡的聲音。</td><td>是</td></tr>
+<tr><td>其他使用者內容（Other User Content）</td><td>你打給 AI 的話、剪法、剪輯摘要、影片裡說話轉成的文字、你寫的重點原因、匯入的音樂檔的檔名和長度，以及你存的樣式名稱。</td><td>是</td></tr>
 <tr><td>電子郵件地址（Email Address）</td><td>你登入時 Apple 給我們的 email，可能是 Apple 的「隱藏我的電子郵件」地址。</td><td>是</td></tr>
 <tr><td>名字（Name）</td><td>你登入時 Apple 給我們的名字（Apple 只在第一次給）。</td><td>是</td></tr>
 <tr><td>使用者 ID（User ID）</td><td>Apple 給我們的帳號編號。我們存的是它的單向雜湊，不是編號本身。</td><td>是</td></tr>
-<tr><td>產品互動（Product Interaction）</td><td>用了哪個功能、哪一天、幾次；另外有 App 版本、iPhone 型號、iOS 版本和語言。</td><td>是</td></tr>
-<tr><td>其他診斷資料（Other Diagnostic Data）</td><td>我們測試伺服器上的請求紀錄（見第 5 節）。只有固定欄位，例如耗時、次數和錯誤代碼。</td><td>否</td></tr>
+<tr><td>產品互動（Product Interaction）</td><td>你的帳號用了哪個 AI 功能、哪一天、幾次。</td><td>是</td></tr>
+<tr><td>其他診斷資料（Other Diagnostic Data）</td><td>我們測試伺服器上的請求紀錄，以及可選的測試版診斷（見第 2、5 節）。只有固定欄位，例如耗時、次數和錯誤代碼。</td><td>否</td></tr>
 </tbody>
 </table>
 </div>
 
 <h2>4. 登入資料</h2>
-<p>Apple 給我們的使用者 ID、名字和 email（email 可能是隱藏的）只用來認人和算用量。email 和名字加密存放。我們也存 Apple 的 refresh token（加密），它唯一的用途是在你刪除帳號時向 Apple 撤銷授權。</p>
-<p>我們不存你的影片、專案、聊天內容和付款資料。</p>
+<p>Apple 給我們的使用者 ID、名字和 email（email 可能是隱藏的）只用來認人和算用量，不會交給 Google。email 和名字加密存放。我們也存 Apple 的 refresh token（加密），它唯一的用途是在你刪除帳號時向 Apple 撤銷授權。</p>
+<p>要用 AI 功能，你的 iPhone 也會透過 Apple 的 App Attest 向我們的伺服器註冊。為此我們會存一個金鑰編號、一把公鑰，和裝置 token 的單向雜湊。</p>
+<p>我們不存你的原始影片、專案和付款資料。</p>
 
 <h2>5. 測試伺服器的紀錄與保存期間</h2>
 <ul>
-<li><strong>請求內容</strong>（你說的話、剪輯摘要、小圖、說話文字）只轉給 Anthropic 產生計畫。除了第 2 節說的暫時小圖集合以外，我們的伺服器不存，也不會寫進任何紀錄。</li>
-<li><strong>測試伺服器的紀錄。</strong>為了在測試期間查問題，測試伺服器每個請求寫一行，只有固定欄位：例如路徑、模式、耗時、次數、狀態和錯誤代碼。這些紀錄不含你說的話、小圖、說話文字、檔名、token 或地址。我們的託管平台（Cloudflare）也會收到每個請求的 IP 位址，並可能依它自己的政策留請求紀錄。</li>
+<li><strong>請求內容</strong>（你打的話、剪法、剪輯摘要、小圖、說話文字）會轉給 Google 來剪片。一鍵剪片和新增剪法是在背景跑的工作：工作等待或執行時，我們的伺服器會暫時保存這個請求（一個工作最多 56 分鐘就會被停掉），工作結束就清掉。結果最多保存 24 小時，你的手機收到後會更早移除。請求內容不會寫進任何紀錄。</li>
+<li><strong>上傳的影片縮小版</strong>存在 Google 的檔案服務，不存在我們的伺服器。我們的伺服器只留每次上傳的記錄（例如大小、長度和 Google 的檔案名稱）。縮小版 55 分鐘後就不再使用；上傳開始大約 60 分鐘後，伺服器會要求 Google 刪除。你選「停止使用 AI」、刪除帳號，或新增剪法的工作結束時，會更早要求刪除。刪除失敗會再試。除此之外，Google 依它自己的政策處理收到的資料，我們無法控制。</li>
+<li><strong>測試伺服器的紀錄。</strong>為了在測試期間查問題，測試伺服器每個請求寫一行，只有固定欄位：例如路徑、模式、耗時、次數、狀態和錯誤代碼。這些紀錄不含你打的話、小圖、說話文字、檔名、token 或地址。你打開測試版診斷時，診斷也寫進同一份紀錄。我們的託管平台（Cloudflare）也會收到每個請求的 IP 位址，並可能依它自己的政策留請求紀錄。我們的伺服器也會用 IP 位址計算請求次數，用來限制流量。</li>
 <li><strong>測試紀錄保存多久：</strong>測試期間保存，用來查問題。目前還沒有定固定的保存天數；定了會寫在這份政策裡。</li>
-<li><strong>使用次數：</strong>存當天加前 90 天，更早的刪除。用來擋重複送的批次編號存 35 天。</li>
+<li><strong>使用次數：</strong>存當天加前 90 天，更早的刪除。</li>
 <li><strong>帳號記錄</strong>（email、名字、帳號編號的雜湊、裝置清單）：存到你自己刪除帳號為止，沒有自動到期。</li>
-<li><strong>Anthropic</strong> 依它自己的政策處理收到的資料，我們無法控制。</li>
+<li><strong>裝置註冊資料</strong>（見第 4 節）：目前還沒有定刪除的期限。</li>
 </ul>
 
 <h2>6. 怎麼刪除你的資料</h2>
 <ul>
-<li><strong>刪除帳號：</strong>設定 &gt; 帳號 &gt; 刪除帳號。App 會先向 Apple 撤銷授權。撤銷失敗時，什麼都不會刪，你可以再試。撤銷成功後，我們會刪掉伺服器上的帳號記錄、你的使用次數和批次編號，以及你各台裝置的帳號 token。</li>
-<li>登入之前的使用次數是記在 App 的安裝上，不屬於你的帳號。刪除帳號不會刪它，它在 90 天後自動刪除。裝置本身的 token 仍是註冊狀態。</li>
-<li><strong>手機上的資料：</strong>專案和 AI 聊天留在手機上。刪除專案會一起刪掉它的聊天。「停止使用 AI」會刪掉所有專案的聊天。刪掉 App 就會移除手機上存的一切。</li>
+<li><strong>刪除帳號：</strong>設定 &gt; 帳號 &gt; 刪除帳號（Settings &gt; Account &gt; Delete Account）。我們的伺服器會先向 Apple 撤銷授權。撤銷失敗時，什麼都不會刪，你可以再試。撤銷成功後，我們會移除你各台裝置上傳的影片縮小版的記錄，並要求 Google 刪除那些縮小版；接著刪掉伺服器上的帳號記錄、你的使用次數，以及你各台裝置的帳號 token。裝置本身的 token 仍是註冊狀態。</li>
+<li>在你的手機上，刪除帳號會停掉 AI 的請求，並移除 AI 留在手機上的東西（為了上傳做的影片縮小版、還沒打開的結果、AI 對話）。你的專案和影片不會動。</li>
+<li><strong>登出：</strong>設定 &gt; 帳號 &gt; 登出（Sign Out）會停掉這台手機上的 AI 請求。帳號記錄仍留在我們的伺服器。</li>
+<li><strong>停止使用 AI</strong>（見第 2 節）：App 會取消 AI 的工作，並刪掉手機上為了上傳做的影片縮小版、還沒打開的結果和 AI 對話。App 也會要求我們的伺服器刪除你的工作和上傳的影片縮小版；伺服器再要求 Google 刪除。手機離線時，縮小版會照第 5 節的時間刪除。</li>
+<li><strong>手機上的資料：</strong>你的專案和存的剪法留在手機上。刪掉 App 就會移除手機上存的一切。</li>
 </ul>
 
 <h2>7. 兒童</h2>
